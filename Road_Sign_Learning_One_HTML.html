@@ -1,0 +1,235 @@
+
+<html>
+<head>
+
+<title>Road Sign Learning and Identification Website</title>
+<link rel="stylesheet"
+      href="style.css">
+
+</head>
+<body>
+<header><h1>Road Sign Learning and Identification</h1>
+    <p>Learn traffic signs, understand their meanings and test your knowledge</p>
+</header>
+<nav aria-label="Main navigation">
+<button class="active" data-page="home">Home</button>
+<button data-page="categories">Categories</button>
+<button data-page="gallery">Sign Gallery</button>
+<button data-page="quiz">Quiz</button>
+<button data-page="about">About</button>
+</nav>
+<main>
+<section id="home" class="page active">
+<div class="hero"><h2>Welcome to Road Sign Learning</h2>
+<p>Road signs guide drivers, warn them about danger and provide important 
+    information. This website helps learners identify common traffic signs in
+     a simple and interactive way.</p>
+<button class="action" data-go="categories">Explore Categories</button>
+</div>
+<div class="grid">
+    <article class="card">
+    <h3>Learn</h3>
+    <p>Understand the meaning of common traffic signs.</p>
+</article>
+<article class="card"><h3>Identify</h3>
+    <p>Explore signs using symbols, names and descriptions.</p></article>
+<article class="card"><h3>Practice</h3>
+    <p>Attempt a quiz and check your score instantly.</p></article>
+</div>
+<div class="card"><h3>Why learn road signs?</h3>
+    <ul>
+    <li>They help prevent road accidents.</li>
+    <li>They make traffic movement organised.</li>
+    <li>They inform road users about rules and hazards.</li>
+    <li>They encourage safe driving.</li>
+</ul>
+</div>
+</section>
+<section id="categories" class="page">
+<div class="card"><h2>Traffic Sign Categories</h2>
+    <p>Traffic signs are grouped according to the message they communicate.</p>
+<div class="grid"><article class="sign-card"><div class="symbol">🛑</div><h3>Mandatory / Regulatory</h3>
+    <p>Rules and restrictions that road users must follow.</p></article>
+<article class="sign-card"><div class="symbol">⚠️</div><h3>Cautionary / Warning</h3>
+    <p>Warnings about turns, crossings and possible hazards.</p></article>
+<article class="sign-card"><div class="symbol">ℹ️</div><h3>Informatory</h3>
+    <p>Information about places and useful facilities.</p>
+</article>
+</div>
+</div>
+<div class="card"><h3>Category comparison table</h3>
+    <div class="table-wrap">
+    <table>
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Example</th>
+                <th>Purpose</th>
+            </tr>
+        </thead>
+<tbody>
+    <tr>
+        <td>Mandatory</td>
+        <td>Stop</td>
+        <td>Requires the driver to stop.</td>
+    </tr>
+    <tr>
+        <td>Cautionary</td>
+        <td>School Ahead</td>
+        <td>Warns about a school area.</td>
+    </tr>
+    <tr>
+        <td>Informatory</td>
+        <td>Hospital</td>
+        <td>Shows a nearby hospital.</td>
+    </tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="gallery" class="page">
+<div class="card"><h2>Road Sign Gallery</h2>
+    <p>Search by sign name or filter by category.</p>
+    <div class="grid">
+<div>
+    <label for="searchSign">Search sign</label>
+    <input id="searchSign" type="search" placeholder="e.g. Stop">
+</div>
+<div>
+    <label for="filterCategory">Category</label>
+    <select id="filterCategory">
+        <option value="all">All categories</option>
+        <option>Mandatory</option>
+        <option>Cautionary</option>
+        <option>Informatory</option>
+    </select>
+</div>
+</div></div>
+<div id="signList" class="grid" aria-live="polite"></div>
+<div class="card">
+    <h3>Sign information table</h3>
+    <div class="table-wrap">
+        <table><thead>
+            <tr>
+                <th>Sign</th>
+                <th>Category</th>
+                <th>Meaning</th>
+            </tr></thead>
+            <tbody id="signTableBody">
+
+            </tbody>
+        </table>
+    </div></div>
+</section>
+<section id="quiz" class="page">
+    <div class="card"><h2>Test Your Knowledge</h2>
+        <p>Select one answer for each question.</p>
+<form id="quizForm">
+<div class="question"><b>1. What does a STOP sign instruct a driver to do?</b>
+    <label><input type="radio" name="q1" value="a"> Increase speed</label>
+    <label><input type="radio" name="q1" value="b"> Stop the vehicle</label>
+    <label><input type="radio" name="q1" value="c"> Turn left</label>
+</div>
+<div class="question"><b>2. Which category warns about possible danger?</b>
+    <label><input type="radio" name="q2" value="a"> Informatory</label>
+    <label><input type="radio" name="q2" value="b"> Cautionary</label>
+    <label><input type="radio" name="q2" value="c"> Decorative</label>
+</div>
+<div class="question"><b>3. What does NO PARKING mean?</b>
+    <label><input type="radio" name="q3" value="a"> Parking is allowed</label>
+    <label><input type="radio" name="q3" value="b"> Parking is not allowed</label>
+    <label><input type="radio" name="q3" value="c"> Hospital nearby</label>
+</div>
+<div class="question"><b>4. Which sign indicates a nearby hospital?</b>
+    <label><input type="radio" name="q4" value="a"> Hospital</label>
+    <label><input type="radio" name="q4" value="b"> No Entry</label>
+    <label><input type="radio" name="q4" value="c"> U-turn prohibited</label>
+</div>
+<button class="action" type="submit">Submit Quiz</button> 
+<button class="action" type="reset">Reset</button>
+<p id="quizResult" class="result"></p>
+</form>
+</div></section>
+<section id="about" class="page"><div class="card">
+    <h2>About This Project</h2>
+<p>This educational project helps users learn basic traffic signs and their meanings.
+     It uses HTML5 for structure, CSS for presentation, JavaScript for interaction and 
+     XML for structured sign information.
+    </p>
+<h3>Technologies Used</h3>
+<ul>
+    <li>HTML5: structure and semantic elements.</li>
+    <li>CSS3: styling, Flexbox and responsive layout.</li>
+    <li>JavaScript: navigation, filtering, quiz and validation.</li>
+    <li>XML: structured road-sign information.</li>
+</ul>
+</div>
+<div class="card">
+    <h3>Send Feedback</h3>
+    <form id="feedbackForm" novalidate>
+<label for="visitorName">Your name</label>
+<input id="visitorName" type="text" placeholder="Enter your name">
+<label for="visitorEmail">Email address</label>
+<input id="visitorEmail" type="email" placeholder="name@example.com">
+<label for="visitorMessage">Your feedback</label>
+<textarea id="visitorMessage" rows="4" placeholder="Write your feedback"></textarea>
+<button class="action" type="submit">Submit Feedback</button>
+<p id="feedbackResult" class="result"></p>
+</form>
+</div></section>
+</main>
+<footer>Road Sign Learning and Identification Website | Web Technology Practical</footer>
+<!-- XML is embedded here so the website runs from this single HTML file. -->
+<script id="roadSignXml" type="application/xml">
+<trafficSigns>
+<sign><name>Stop</name><category>Mandatory</category><symbol>🛑</symbol><meaning>Come to a complete stop before proceeding.</meaning></sign>
+<sign><name>No Entry</name><category>Mandatory</category><symbol>⛔</symbol><meaning>Vehicles are not allowed to enter.</meaning></sign>
+<sign><name>No Parking</name><category>Mandatory</category><symbol>🅿️</symbol><meaning>Parking is prohibited in this area.</meaning></sign>
+<sign><name>Speed Limit</name><category>Mandatory</category><symbol>🔢</symbol><meaning>Do not exceed the displayed speed limit.</meaning></sign>
+<sign><name>U-turn Prohibited</name><category>Mandatory</category><symbol>↩️</symbol><meaning>Taking a U-turn is not permitted.</meaning></sign>
+<sign><name>School Ahead</name><category>Cautionary</category><symbol>🏫</symbol><meaning>Drive carefully because a school is nearby.</meaning></sign>
+<sign><name>Pedestrian Crossing</name><category>Cautionary</category><symbol>🚶</symbol><meaning>Watch for pedestrians crossing the road.</meaning></sign>
+<sign><name>Right Curve</name><category>Cautionary</category><symbol>↪️</symbol><meaning>The road bends to the right ahead.</meaning></sign>
+<sign><name>Railway Crossing</name><category>Cautionary</category><symbol>🚆</symbol><meaning>A railway crossing is ahead.</meaning></sign>
+<sign><name>Hospital</name><category>Informatory</category><symbol>🏥</symbol><meaning>A hospital or medical facility is nearby.</meaning></sign>
+<sign><name>Parking</name><category>Informatory</category><symbol>🅿️</symbol><meaning>A parking facility is available.</meaning></sign>
+</trafficSigns>
+</script>
+<script>
+const xmlText=document.getElementById('roadSignXml').textContent;
+const xmlDoc=new DOMParser().parseFromString(xmlText,'application/xml');
+const signs=Array.from(xmlDoc.querySelectorAll('sign')).map(x=>({name:x.querySelector('name').textContent,category:x.querySelector('category').textContent,symbol:x.querySelector('symbol').textContent,meaning:x.querySelector('meaning').textContent}));
+
+// feature 1: switch between five website pages.
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('nav button[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.go)));
+
+//  feature 2: XML-based gallery, search and category filter.
+function displaySigns(){const q=document.getElementById('searchSign').value.toLowerCase().trim(),
+cat=document.getElementById('filterCategory').value;
+const matches=signs.filter(s=>s.name.toLowerCase().includes(q)&&(cat==='all'||s.category===cat));
+const list=document.getElementById('signList'),tbody=document.getElementById('signTableBody');
+list.innerHTML='';tbody.innerHTML='';
+if(!matches.length)list.innerHTML='<p class="card">No matching signs found.</p>';
+matches.forEach(s=>{const card=document.createElement('article');
+card.className='sign-card';card.innerHTML=`<div class="symbol">${s.symbol}</div>
+<h3>${s.name}</h3><span class="tag">${s.category}</span><p>${s.meaning}</p>`;list.appendChild(card);
+const row=document.createElement('tr');[s.name,s.category,s.meaning].forEach(v=>{const td=document.createElement('td')
+;td.textContent=v;row.appendChild(td);});tbody.appendChild(row);});}
+document.getElementById('searchSign').addEventListener('input',displaySigns);document.getElementById('filterCategory').addEventListener('change',displaySigns);displaySigns();
+
+// feature 3: quiz checking, scoring and unanswered-question validation.
+document.getElementById('quizForm').addEventListener('submit',function(e){e.preventDefault();const key={q1:'b',q2:'b',q3:'b',q4:'a'};let score=0,missing=0;
+Object.keys(key).forEach(k=>{const a=this.querySelector(`input[name="${k}"]:checked`);if(!a)missing++;else if(a.value===key[k])score++;});
+document.getElementById('quizResult').textContent=missing?`Please answer all questions. ${missing} unanswered.`:`Your score: ${score} out of 4. ${score===4?'Excellent work!':'Keep practising!'}`;});
+document.getElementById('quizForm').addEventListener('reset',()=>document.getElementById('quizResult').textContent='');
+
+// feature 4: feedback form validation.
+document.getElementById('feedbackForm').addEventListener('submit',function(e){e.preventDefault();
+    const n=document.getElementById('visitorName').value.trim(),m=document.getElementById('visitorMessage').value.trim(),em=document.getElementById('visitorEmail').value.trim(),out=document.getElementById('feedbackResult');
+if(!n||!m||!em)out.textContent='Please fill in all fields.';else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em))out.textContent='Please enter a valid email address.';
+else{out.textContent='Thank you! Your feedback has been validated (demo only).';this.reset();}});
+</script>
+</body></html>

@@ -1,0 +1,214 @@
+/* Basic settings for the whole website */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    background-color: aliceblue;
+    color: darkslategray;
+    line-height: 1.6;
+}
+
+/* Header section */
+header {
+    background-color: steelblue;
+    color: white;
+    text-align: center;
+    padding: 24px 12px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Navigation menu */
+nav {
+    position: sticky;
+    top: 0;
+    background-color: midnightblue;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    padding: 9px;
+    z-index: 5;
+}
+
+nav button {
+    border: none;
+    background-color: transparent;
+    color: white;
+    padding: 11px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+nav button:hover,
+nav button.active {
+    background-color: gold;
+    color: black;
+}
+
+/* Main content */
+main {
+    max-width: 1080px;
+    margin: 24px auto;
+    padding: 0 16px;
+    min-height: 65vh;
+}
+
+/* Website pages */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Cards and content boxes */
+.card,
+.hero,
+.sign-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 17px;
+    box-shadow: 0 3px 12px lightgray;
+}
+
+/* Welcome section */
+.hero {
+    border-left: 6px solid gold;
+}
+
+h2 {
+    color: steelblue;
+    margin-top: 0;
+}
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+}
+
+/* Road sign cards */
+.sign-card {
+    text-align: center;
+    border: 1px solid lightgray;
+}
+
+.symbol {
+    font-size: 44px;
+}
+
+/* Category tag */
+.tag {
+    background-color: aliceblue;
+    color: steelblue;
+    border-radius: 20px;
+    padding: 3px 9px;
+    font-size: 12px;
+}
+
+/* Buttons */
+button.action {
+    background-color: steelblue;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button.action:hover {
+    background-color: darkblue;
+}
+
+/* Form elements */
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid silver;
+    border-radius: 6px;
+    font: inherit;
+}
+
+/* Quiz questions */
+.question {
+    background-color: whitesmoke;
+    border: 1px solid lightsteelblue;
+    border-radius: 8px;
+    padding: 13px;
+    margin: 12px 0;
+}
+
+.question label {
+    font-weight: normal;
+}
+
+.question input {
+    width: auto;
+}
+
+/*Table design */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 12px 0;
+}
+
+th,
+td {
+    border: 1px solid lightgray;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: aliceblue;
+}
+
+/* Result message */
+.result {
+    font-weight: bold;
+    color: steelblue;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: midnightblue;
+    color: white;
+    padding: 15px;
+}
+
+
+@media (max-width: 600px) {
+    nav button {
+        flex: 1 1 40%;
+    }
+
+    th,
+    td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
